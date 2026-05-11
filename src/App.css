@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+
+}
+
+body {
+  background-color: #f5f0e8;
+  color: #333;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+h1 {
+  color: #c17f4a;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.input-area {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+input { 
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid #e0c9a6;
+  background: #fffaf3;
+  font-size: 16px;
+  color:  #333;
+
+}
+button {
+  padding: 10px 20px;
+  background: #c17f4a;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background: #a06535;
+}
+.btn-zavurshi {
+  background: #069e6a;
+  padding: 8px 12px;
+  font-size: 14px;
+
+}
+.btn-iztriy {
+  background: #c0453a;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+li {
+  list-style: none;
+  background: #fffaf3;
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #e0c9a6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color:#555;
+}
