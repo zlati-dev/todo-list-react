@@ -1,3 +1,4 @@
+import TodoItem from './components/TodoItem'
 import './App.css'
 import {useState} from 'react'
 function App() {
@@ -37,14 +38,12 @@ function App() {
       <button onClick={добави}>Добави</button>
       <ul>
         {задачи.map(з => (
-          <li key= {з.id} style={{
-            textDecoration: з.завършена ? 'line-through' : 'none'
-          }}>
-            {з.текст}
-            <button className='btn-zavurshi' onClick={() => завърши (з.id)}>✅</button>
-            <button className='btn-iztriy' onClick={() => изтрий(з.id)}>❌</button>
-
-          </li>
+             <TodoItem
+              key={з.id}
+              задача={з}
+              завърши={завърши}
+              изтрий={изтрий}
+             />   
         ))}
 
       </ul>
