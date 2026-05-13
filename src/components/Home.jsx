@@ -1,9 +1,15 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import TodoItem from './TodoItem'
 
 function Home() {
-    const [задачи, setЗадачи] = useState([])
+    const [задачи, setЗадачи] = useState(() => {
+        const запазени = localStorage.getItem('задачи')
+        return запазени ? JSON.parse(запазени) : []
+    })
     const [нова, setНова] = useState('')
+    useEffect(() => {
+        localStorage.setItem('задачи', JSON.stringify(задачи))
+    }, [задачи])
 
     const добави = () => {
         if (нова === '') return
